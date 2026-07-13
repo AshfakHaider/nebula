@@ -18,7 +18,7 @@ Resend, Sentry, and PostHog.
 ## Local development
 
 ```bash
-pnpm install
+npm install
 cp .env.example .env
 npm run dev
 ```
