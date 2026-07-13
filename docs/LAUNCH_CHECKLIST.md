@@ -46,7 +46,7 @@ Set these in Vercel:
 
 - `VITE_SUPABASE_URL`
 - `VITE_SUPABASE_PUBLISHABLE_KEY`
-- `VITE_APP_URL`
+- `VITE_APP_URL=https://nebula-delta-blush.vercel.app`
 - `VITE_DEMO_MODE=false`
 - `VITE_SENTRY_DSN`
 - `VITE_SENTRY_ENVIRONMENT=production`
