@@ -1,0 +1,28 @@
+project_id = "nebula-analytics"
+
+[functions.ingest-events]
+verify_jwt = false
+
+[functions.nebula-ai]
+verify_jwt = true
+
+[functions.analyze-project]
+verify_jwt = true
+
+[functions.create-checkout-session]
+verify_jwt = true
+
+[functions.create-portal-session]
+verify_jwt = true
+
+[functions.stripe-webhook]
+verify_jwt = false
+
+[functions.report-usage]
+verify_jwt = false
+
+[functions.weekly-report]
+verify_jwt = false
+
+[functions.send-email]
+verify_jwt = true
